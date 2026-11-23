@@ -84,3 +84,5 @@ farewell = 'おやすみ|お休み|またね|また明日|じゃあね|ばいば
 smallTalk = 'こんにちは|こんばんは|おはよう(ございます)?|やっほー?|やあ|ただいま|おかえり|久しぶり|ごめん(なさい|ね)?|すみません|すまん|ありがと(う)?|おやすみ|じゃあね|またね|ばいばい|よろしく|うん|ううん|はい|ええ|おう|へえ|ふーん|そうなんだ|そっか|そう|なるほど|まあね|まあ|いいよ|わかった|了解|おっけー|ok'
 # marks not counted as content
 smallTalkStrip = '[\s、。！？!?…・ー〜~,.「」『』()（）]'
+# words that may be an invitation to a call (also match "a friend came over", so the reply decides)
+callRequest = '通話|ボイチャ|ＶＣ|vc|来て|きて|来れる|これる|おいで|入って|はいって|入れる|はいれる|話そ|はなそ|喋ろ|しゃべろ|電話'
