@@ -1,0 +1,16 @@
+{
+  "name": "@arklight/nimbi-lang-ja",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "files": [
+    "ja",
+    "en",
+    "*.toml",
+    "*.md"
+  ],
+  "scripts": {
+    "prepare": "git config core.hooksPath .githooks",
+    "check:private": "node scripts/check-private.mjs"
+  }
+}

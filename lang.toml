@@ -1,0 +1,44 @@
+# The Japanese language pack: word material the brain's code uses for Japanese.
+# Every instruction to the model is in the persona, not here.
+code = "ja"
+
+# A reply that opens with this is a stage note ("（黙って聞いた）"), not speech
+notePrefix = "（"
+
+# Words that show talk about time or dates (then the current time is noted): greetings, sleeping and
+# waking, days and dates
+time = '何時|時間|時刻|\d+\s*時|\d+\s*日|\d+\s*月|日付|何日|曜|明日|あした|あす|昨日|きのう|おととい|あさって|今週|来週|先週|今月|来月|先月|今年|来年|去年|朝|昼|夜|晩|夕方|夕飯|深夜|午前|午後|早起き|寝坊|遅刻|寝る|寝よ|寝ます|寝た|眠|起き|おはよ|こんにちは|こんばんは|おやすみ|週末|休日|平日|連休|締め切り|締切|予定|いつ'
+
+# Turning text into something a voice can read, after the language-neutral cleanup
+speakable = [
+  # laughter written as w (www, or one w right after Japanese text)
+  ['[wｗ]{2,}|(?<=[ぁ-んァ-ヶー一-龠、。！？!?])[wｗ](?=$|[\s、。！？!?])', ''],
+  # full-width marks read more naturally
+  ['!', '！'],
+  ['\?', '？'],
+]
+
+[sentences]
+# where speech is cut into pieces
+end = "。！？!?…♪"
+# what stays with the end of a sentence (repeated marks, closing quotes)
+trail = "。！？!?…♪」』）)"
+# where the first sentence may be cut early
+clause = "、，,"
+# full stops when limiting the number of sentences
+stops = "。！？!?"
+# closing brackets kept with the last sentence
+closers = "」』）)"
+# ends that may still grow, so the splitter waits
+growing = "…!?！？"
+# what ends a phrase when looking for repeated phrases
+phrase = "、。！？!?…"
+
+[date]
+weekdays = ["日", "月", "火", "水", "木", "金", "土"]
+format = "{month}月{day}日（{weekday}）{hour}時{minute}分"
+
+# around another speaker's name: "［名前］こんにちは"
+[speaker]
+open = "［"
+close = "］"
