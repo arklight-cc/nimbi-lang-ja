@@ -75,3 +75,12 @@ filler = '^[ぁ-んァ-ヶー]$'
 laughter = '^[\s、。！!？?…ー〜~]*(?:あはは+|ははは*|わはは+|ふふふ*|へへへ*|えへへ+|くくく*|[wｗ]+)[\s、。！!？?…ー〜~]*$'
 # sentence endings after which a longer pause comes (trailing off)
 trailingOff = ["…", "‥", "..."]
+
+# Set phrases, for telling what kind of thing was said
+[phrases]
+# a goodbye: after it she does not speak first until the owner speaks again
+farewell = 'おやすみ|お休み|またね|また明日|じゃあね|ばいばい|バイバイ|寝るわ|寝るね|寝るよ|寝ます|落ちるわ|落ちるね|落ちるよ|落ちます|抜けるわ|抜けるね|抜けるよ|抜けます|ばいば|bye'
+# greetings, backchannels and apologies: what is left without them is the content of a line
+smallTalk = 'こんにちは|こんばんは|おはよう(ございます)?|やっほー?|やあ|ただいま|おかえり|久しぶり|ごめん(なさい|ね)?|すみません|すまん|ありがと(う)?|おやすみ|じゃあね|またね|ばいばい|よろしく|うん|ううん|はい|ええ|おう|へえ|ふーん|そうなんだ|そっか|そう|なるほど|まあね|まあ|いいよ|わかった|了解|おっけー|ok'
+# marks not counted as content
+smallTalkStrip = '[\s、。！？!?…・ー〜~,.「」『』()（）]'
