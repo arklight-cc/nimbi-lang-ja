@@ -18,6 +18,9 @@ speakable = [
   ['\?', '？'],
 ]
 
+# read once at start and thrown away, so the first reply is not slow
+warmupText = "あ。"
+
 [sentences]
 # where speech is cut into pieces
 end = "。！？!?…♪"
