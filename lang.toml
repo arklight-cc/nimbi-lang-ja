@@ -89,6 +89,8 @@ trailingOff = ["…", "‥", "..."]
 [phrases]
 # a goodbye: after it she does not speak first until the owner speaks again
 farewell = 'おやすみ|お休み|またね|また明日|じゃあね|ばいばい|バイバイ|寝るわ|寝るね|寝るよ|寝ます|落ちるわ|落ちるね|落ちるよ|落ちます|抜けるわ|抜けるね|抜けるよ|抜けます|ばいば|bye'
+# insisting on a goodbye: she holds them back less
+insist = '本当に|ほんとに|ほんとうに|マジで|まじで|ガチで|がちで|もう寝る|もう無理|限界'
 # greetings, backchannels and apologies: what is left without them is the content of a line
 smallTalk = 'こんにちは|こんばんは|おはよう(ございます)?|やっほー?|やあ|ただいま|おかえり|久しぶり|ごめん(なさい|ね)?|すみません|すまん|ありがと(う)?|おやすみ|じゃあね|またね|ばいばい|よろしく|うん|ううん|はい|ええ|おう|へえ|ふーん|そうなんだ|そっか|そう|なるほど|まあね|まあ|いいよ|わかった|了解|おっけー|ok'
 # marks not counted as content
