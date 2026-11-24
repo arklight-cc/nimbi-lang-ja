@@ -40,6 +40,11 @@ phrase = "、。！？!?…"
 [date]
 weekdays = ["日", "月", "火", "水", "木", "金", "土"]
 format = "{month}月{day}日（{weekday}）{hour}時{minute}分"
+# how long ago
+justNow = "ついさっき"
+minutesAgo = "{n}分前"
+hoursAgo = "{n}時間前"
+daysAgo = "{n}日前"
 # a day, with the year (memory records)
 day = "{year}年{month}月{day}日（{weekday}）"
 # shorter days (memory): without the year, with the year, with the weekday
