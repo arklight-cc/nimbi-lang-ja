@@ -102,6 +102,8 @@ smallTalk = 'こんにちは|こんばんは|おはよう(ございます)?|や�
 smallTalkStrip = '[\s、。！？!?…・ー〜~,.「」『』()（）]'
 # words that may be an invitation to a call (also match "a friend came over", so the reply decides)
 callRequest = '通話|ボイチャ|ＶＣ|vc|来て|きて|来れる|これる|おいで|入って|はいって|入れる|はいれる|話そ|はなそ|喋ろ|しゃべろ|電話'
+# a line that ends in a question: she waits for the answer, and soon follows it up when none comes
+question = '[？?]|かな|だっけ'
 
 # Reading what goes into memory, and checking what the memory model wrote. Regular expressions.
 [memory]
